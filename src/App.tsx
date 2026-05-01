@@ -1,8 +1,5 @@
-//File: App.tsx located in app-name/src/
-function App() {
-  return (
-    <div></div>
-  )
-}
+// File: App.tsx located in app-name/src/
 
-export default App
+export default function App() {
+  return <h1>Hello World</h1>;
+}
